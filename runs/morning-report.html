@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NightGuard Morning Handover Dashboard</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --success: #22c55e;
+      --warn: #eab308;
+      --danger: #ef4444;
+      --border: #334155;
+    }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 2rem;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    h1 { margin: 0; font-size: 2rem; color: var(--accent); }
+    .badge {
+      padding: 0.35rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .metric-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.5rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+    .metric-title { font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .metric-value { font-size: 2.25rem; font-weight: 700; }
+    .success-val { color: var(--success); }
+    .danger-val { color: var(--danger); }
+    .warn-val { color: var(--warn); }
+    section {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 { margin-top: 0; font-size: 1.25rem; border-bottom: 1px solid var(--border); padding-bottom: 0.75rem; color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--text-muted); font-size: 0.875rem; text-transform: uppercase; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer { text-align: center; color: var(--text-muted); margin-top: 3rem; font-size: 0.875rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>NightGuard Morning Handover</h1>
+        <p style="color: var(--text-muted); margin: 0.5rem 0 0 0;">Autonomous Overnight Developer Handover Dashboard</p>
+      </div>
+      <div>
+        <span class="badge">Status: RUNNING</span>
+      </div>
+    </header>
+
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-title">Attempted</div>
+        <div class="metric-value">1</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-title">Bugs Fixed</div>
+        <div class="metric-value success-val">1</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-title">Escalated (Human)</div>
+        <div class="metric-value warn-val">1</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-title">Failed / Retries</div>
+        <div class="metric-value danger-val">1 <span style="font-size: 1rem; color: var(--text-muted);">(2 retries)</span></div>
+      </div>
+    </div>
+
+    <section>
+      <h2>Pull Requests Awaiting Human Approval (1)</h2>
+      
+        <table>
+          <thead>
+            <tr><th>Issue Key</th><th>PR Title</th><th>Branch</th><th>Link</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>BUG-1</strong></td><td>fix(BUG-1)</td><td><code>nightguard/fix-bug-1</code></td><td><a href="https://github.com/pr/1" target="_blank">View PR</a></td></tr>
+          </tbody>
+        </table>
+      
+    </section>
+
+    <section>
+      <h2>High-Risk Escalations for Human Review (1)</h2>
+      
+        <table>
+          <thead>
+            <tr><th>Issue Key</th><th>Risk Score</th><th>Reason</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>SEC-2</strong></td><td><span style="color: var(--warn);">90</span></td><td>High security risk: sql</td></tr>
+          </tbody>
+        </table>
+      
+    </section>
+
+    <section>
+      <h2>Crash Recovery & Timeline Events</h2>
+      
+        <ul>
+          <li><strong>[2026-12-18T13:09:08.375Z]</strong> Crash recovery test event</li>
+        </ul>
+      
+    </section>
+
+    <div class="footer">
+      Generated by NightGuard &bull; Powered by Omega SDK &amp; Tirion AI &bull; Shift ID: shift-1797599348371
+    </div>
+  </div>
+</body>
+</html>
