@@ -1,5 +1,5 @@
 import path from 'node:path';
-import { AgentWorkflowRunner, defineWorkflow, ToolRegistry } from '@future-agi/omega-core';
+import { AgentWorkflowRunner, defineWorkflow, ToolRegistry, inputStep, toolStep, outputStep } from '@future-agi/omega-core';
 import { FileMemoryStore } from '@future-agi/omega-memory';
 import { config } from './config.js';
 import { logger } from './logger.js';
@@ -15,18 +15,20 @@ export async function runNightGuardWorkflow({ once = false, dryRun = false } = {
   cp.status = 'running';
   saveCheckpointAtomic(cp);
 
-  const memoryStore = new FileMemoryStore({ root: config.memoryDir });
+  const memoryStore = new FileMemoryStore(config.memoryDir);
   const registry = new ToolRegistry();
 
   // Define 6-agent workflow using Omega defineWorkflow
   const workflowDefinition = defineWorkflow({
     name: 'nightguard-shift',
     steps: [
-      { id: 'analyst', agent: 'sonar-analyst' },
-      { id: 'planner', agent: 'planner-risk' },
-      { id: 'coder', agent: 'tirion-coder' },
-      { id: 'verifier', agent: 'qa-verifier' },
-      { id: 'reporter', agent: 'morning-reporter' },
+      inputStep(),
+      toolStep('analyst', 'sonar_analyze'),
+      toolStep('planner', 'plan_and_triage'),
+      toolStep('coder', 'tirion_fix'),
+      toolStep('verifier', 'qa_verify'),
+      toolStep('reporter', 'morning_report'),
+      outputStep('final', { inputFrom: 'nodes.reporter.content' }),
     ],
   });
 
