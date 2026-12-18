@@ -1,5 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import { logger } from './logger.js';
+import { getNodeExecutable, getGitExecutable } from './executables.js';
 
 export function runTests(repoPath) {
   logger.info('Verifier', `Running tests in ${repoPath}...`);
@@ -15,7 +16,7 @@ export function runTests(repoPath) {
       exitCode = e.status || 1;
       // Fallback to node --test if available
       try {
-        const res2 = execFileSync('node', ['--test'], { cwd: repoPath, encoding: 'utf8', std: 'pipe' });
+        const res2 = execFileSync(getNodeExecutable(), ['--test'], { cwd: repoPath, encoding: 'utf8', std: 'pipe' });
         output = res2;
         exitCode = 0;
       } catch (err) {
@@ -34,15 +35,16 @@ export function runTests(repoPath) {
 
 export function commitAndPushBranch({ repoPath, branch, issue, summary }) {
   logger.info('Verifier', `Committing changes on branch ${branch}...`);
+  const git = getGitExecutable();
   try {
-    execFileSync('git', ['add', '.'], { cwd: repoPath, stdio: 'pipe' });
+    execFileSync(git, ['add', '.'], { cwd: repoPath, stdio: 'pipe' });
     const commitMsg = `fix(${issue.key}): ${issue.message}\n\nAutomated fix by NightGuard & Tirion.\nSonarQube Rule: ${issue.rule}`;
-    execFileSync('git', ['commit', '-m', commitMsg], { cwd: repoPath, stdio: 'pipe' });
+    execFileSync(git, ['commit', '-m', commitMsg], { cwd: repoPath, stdio: 'pipe' });
     logger.info('Verifier', `Committed changes for ${issue.key}`);
 
     // Push only if remote is configured
     try {
-      execFileSync('git', ['push', '-u', 'origin', branch], { cwd: repoPath, stdio: 'pipe' });
+      execFileSync(git, ['push', '-u', 'origin', branch], { cwd: repoPath, stdio: 'pipe' });
       logger.info('Verifier', `Pushed branch ${branch} to origin.`);
     } catch (pushErr) {
       logger.warn('Verifier', `Could not push branch ${branch} to origin (no remote or network offline): ${pushErr.message}`);

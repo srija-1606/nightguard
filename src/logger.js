@@ -15,13 +15,23 @@ class Logger {
     }
   }
 
+  sanitizeLogValue(value) {
+    if (typeof value !== 'string') {
+      value = String(value);
+    }
+    return value.replace(/[\r\n\x00-\x1f\x7f]/g, ' ');
+  }
+
   getLogFilePath() {
     return this.logFile;
   }
 
   writeLine(level, agent, message) {
     const timestamp = new Date().toISOString();
-    const line = `[${timestamp}] [${level}] [${agent}] ${message}\n`;
+    const cleanLevel = this.sanitizeLogValue(level);
+    const cleanAgent = this.sanitizeLogValue(agent);
+    const cleanMessage = this.sanitizeLogValue(message);
+    const line = `[${timestamp}] [${cleanLevel}] [${cleanAgent}] ${cleanMessage}\n`;
     try {
       fs.appendFileSync(this.logFile, line, 'utf8');
     } catch (e) {
@@ -33,7 +43,9 @@ class Logger {
   writeJsonl(eventObj) {
     const record = {
       timestamp: new Date().toISOString(),
-      ...eventObj,
+      ...Object.fromEntries(
+        Object.entries(eventObj).map(([k, v]) => [k, this.sanitizeLogValue(v)])
+      ),
     };
     try {
       fs.appendFileSync(this.jsonlFile, JSON.stringify(record) + '\n', 'utf8');

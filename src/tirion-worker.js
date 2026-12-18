@@ -1,17 +1,19 @@
 import { execFileSync } from 'node:child_process';
 import { CommandSubagentRunner, LocalSandbox } from '@future-agi/omega-core';
 import { logger } from './logger.js';
+import { getGitExecutable } from './executables.js';
 
 export function createFixBranch(repoPath, issueKey) {
   const branchName = `nightguard/fix-${issueKey.toLowerCase()}`;
+  const git = getGitExecutable();
   try {
     // Ensure we are on default branch or clean state, then create/checkout branch
-    execFileSync('git', ['checkout', '-b', branchName], { cwd: repoPath, stdio: 'pipe' });
+    execFileSync(git, ['checkout', '-b', branchName], { cwd: repoPath, stdio: 'pipe' });
     logger.info('TirionWorker', `Created fix branch: ${branchName}`);
   } catch (e) {
     // If branch already exists, just checkout
     try {
-      execFileSync('git', ['checkout', branchName], { cwd: repoPath, stdio: 'pipe' });
+      execFileSync(git, ['checkout', branchName], { cwd: repoPath, stdio: 'pipe' });
       logger.info('TirionWorker', `Checked out existing fix branch: ${branchName}`);
     } catch (err) {
       logger.error('TirionWorker', `Failed to create/checkout branch ${branchName}: ${err.message}`);
@@ -22,12 +24,13 @@ export function createFixBranch(repoPath, issueKey) {
 }
 
 export function checkoutDefaultBranch(repoPath, baseBranch = 'main') {
+  const git = getGitExecutable();
   try {
-    execFileSync('git', ['checkout', baseBranch], { cwd: repoPath, stdio: 'pipe' });
+    execFileSync(git, ['checkout', baseBranch], { cwd: repoPath, stdio: 'pipe' });
     logger.info('TirionWorker', `Checked out default branch: ${baseBranch}`);
   } catch (e) {
     try {
-      execFileSync('git', ['checkout', 'master'], { cwd: repoPath, stdio: 'pipe' });
+      execFileSync(git, ['checkout', 'master'], { cwd: repoPath, stdio: 'pipe' });
       logger.info('TirionWorker', 'Checked out default branch: master');
     } catch (err) {
       logger.error('TirionWorker', `Failed to checkout default branch: ${err.message}`);
