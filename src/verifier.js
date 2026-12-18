@@ -9,14 +9,14 @@ export function runTests(repoPath) {
     let output = '';
     let exitCode = 0;
     try {
-      const res = execFileSync('npm', ['test'], { cwd: repoPath, encoding: 'utf8', std: 'pipe' });
+      const res = execFileSync(getNodeExecutable(), ['--test'], { cwd: repoPath, encoding: 'utf8', stdio: 'pipe' });
       output = res;
     } catch (e) {
       output = e.stdout || e.message;
       exitCode = e.status || 1;
       // Fallback to node --test if available
       try {
-        const res2 = execFileSync(getNodeExecutable(), ['--test'], { cwd: repoPath, encoding: 'utf8', std: 'pipe' });
+        const res2 = execFileSync(getNodeExecutable(), ['--test'], { cwd: repoPath, encoding: 'utf8', stdio: 'pipe' });
         output = res2;
         exitCode = 0;
       } catch (err) {
