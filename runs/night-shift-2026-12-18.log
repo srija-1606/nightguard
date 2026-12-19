@@ -1,0 +1,93 @@
+[2026-12-18T13:04:12.124Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state
+[2026-12-18T13:04:12.126Z] [WARN] [SonarQube] SonarQube token or project key missing; returning mock quality gate status.
+[2026-12-18T13:04:12.127Z] [WARN] [SonarQube] SonarQube token or project key missing; returning empty mock open issues.
+[2026-12-18T13:04:12.135Z] [INFO] [Checkpoint] Recovery recorded: Crash recovery test event
+[2026-12-18T13:04:12.138Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:04:12.142Z] [INFO] [TestAgent] Hello test info
+[2026-12-18T13:04:12.143Z] [INFO] [TestAgent] EVENT: test_event_type {"foo":"bar"}
+[2026-12-18T13:05:17.008Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state
+[2026-12-18T13:05:17.010Z] [WARN] [SonarQube] SonarQube token or project key missing; returning mock quality gate status.
+[2026-12-18T13:05:17.012Z] [WARN] [SonarQube] SonarQube token or project key missing; returning empty mock open issues.
+[2026-12-18T13:05:17.023Z] [INFO] [Checkpoint] Recovery recorded: Crash recovery test event
+[2026-12-18T13:05:17.027Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:05:17.030Z] [INFO] [TestAgent] Hello test info
+[2026-12-18T13:05:17.031Z] [INFO] [TestAgent] EVENT: test_event_type {"foo":"bar"}
+[2026-12-18T13:06:07.942Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state
+[2026-12-18T13:06:07.944Z] [WARN] [SonarQube] SonarQube token or project key missing; returning mock quality gate status.
+[2026-12-18T13:06:07.944Z] [WARN] [SonarQube] SonarQube token or project key missing; returning empty mock open issues.
+[2026-12-18T13:06:07.952Z] [INFO] [Checkpoint] Recovery recorded: Crash recovery test event
+[2026-12-18T13:06:07.956Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:06:07.960Z] [INFO] [TestAgent] Hello test info
+[2026-12-18T13:06:07.961Z] [INFO] [TestAgent] EVENT: test_event_type {"foo":"bar"}
+[2026-12-18T13:07:11.740Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state
+[2026-12-18T13:07:11.742Z] [WARN] [SonarQube] SonarQube token or project key missing; returning mock quality gate status.
+[2026-12-18T13:07:11.742Z] [WARN] [SonarQube] SonarQube token or project key missing; returning empty mock open issues.
+[2026-12-18T13:07:11.760Z] [INFO] [Checkpoint] Recovery recorded: Crash recovery test event
+[2026-12-18T13:07:11.763Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:07:11.767Z] [INFO] [TestAgent] Hello test info
+[2026-12-18T13:07:11.768Z] [INFO] [TestAgent] EVENT: test_event_type {"foo":"bar"}
+[2026-12-18T13:09:08.367Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state
+[2026-12-18T13:09:08.369Z] [WARN] [SonarQube] SonarQube token or project key missing; returning mock quality gate status.
+[2026-12-18T13:09:08.369Z] [WARN] [SonarQube] SonarQube token or project key missing; returning empty mock open issues.
+[2026-12-18T13:09:08.375Z] [INFO] [Checkpoint] Recovery recorded: Crash recovery test event
+[2026-12-18T13:09:08.378Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:09:08.380Z] [INFO] [TestAgent] Hello test info
+[2026-12-18T13:09:08.381Z] [INFO] [TestAgent] EVENT: test_event_type {"foo":"bar"}
+[2026-12-18T13:30:34.323Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state
+[2026-12-18T13:30:34.381Z] [INFO] [Checkpoint] Recovery recorded: Crash recovery test event
+[2026-12-18T13:30:34.385Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:30:34.397Z] [INFO] [TestAgent] Hello test info
+[2026-12-18T13:30:34.400Z] [INFO] [TestAgent] EVENT: test_event_type {"foo":"bar"}
+[2026-12-18T13:30:47.121Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state
+[2026-12-18T13:30:48.682Z] [INFO] [Checkpoint] Recovery recorded: Crash recovery test event
+[2026-12-18T13:30:48.686Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:30:48.690Z] [INFO] [TestAgent] Hello test info
+[2026-12-18T13:30:48.694Z] [INFO] [TestAgent] EVENT: test_event_type {"foo":"bar"}
+[2026-12-18T13:32:51.583Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state at step 'idle' (cycle 0)
+[2026-12-18T13:32:51.589Z] [INFO] [CLI] NightGuard starting shift. Duration: 6h, Once: true, DryRun: true
+[2026-12-18T13:32:51.594Z] [INFO] [Workflow] Starting NightGuard workflow (once=true, dryRun=true)...
+[2026-12-18T13:32:51.599Z] [ERROR] [CLI] Unhandled error in main: The "paths[0]" argument must be of type string. Received an instance of Object
+[2026-12-18T13:36:57.175Z] [INFO] [CLI] NightGuard starting shift. Duration: 6h, Once: true, DryRun: true
+[2026-12-18T13:36:57.177Z] [INFO] [Workflow] Starting NightGuard workflow (once=true, dryRun=true)...
+[2026-12-18T13:36:57.183Z] [ERROR] [CLI] Unhandled error in main: Invalid workflow definition: $.nodes[1].kind: Unsupported workflow node kind. $.nodes[2].kind: Unsupported workflow node kind. $.nodes[3].kind: Unsupported workflow node kind. $.nodes[4].kind: Unsupported workflow node kind. $.nodes[5].kind: Unsupported workflow node kind.
+[2026-12-18T13:40:03.804Z] [INFO] [CLI] NightGuard starting shift. Duration: 6h, Once: true, DryRun: true
+[2026-12-18T13:40:03.806Z] [INFO] [Workflow] Starting NightGuard workflow (once=true, dryRun=true)...
+[2026-12-18T13:40:03.814Z] [ERROR] [CLI] Unhandled error in main: Invalid workflow definition: $.nodes[1].kind: Unsupported workflow node kind. $.nodes[2].kind: Unsupported workflow node kind. $.nodes[3].kind: Unsupported workflow node kind. $.nodes[4].kind: Unsupported workflow node kind. $.nodes[5].kind: Unsupported workflow node kind.
+[2026-12-18T13:41:12.565Z] [INFO] [CLI] NightGuard starting shift. Duration: 6h, Once: true, DryRun: true
+[2026-12-18T13:41:12.567Z] [INFO] [Workflow] Starting NightGuard workflow (once=true, dryRun=true)...
+[2026-12-18T13:41:12.581Z] [INFO] [Analyst] Fetching SonarQube quality gate and open issues...
+[2026-12-18T13:41:13.913Z] [INFO] [Analyst] Found 1 open issues from SonarQube.
+[2026-12-18T13:41:13.914Z] [INFO] [Analyst] 1 candidate issues remaining after filtering checkpoint.
+[2026-12-18T13:41:13.916Z] [INFO] [Planner] Classifying risk for candidate issues...
+[2026-12-18T13:41:13.920Z] [INFO] [Planner] Issue AaKJUmF8nlTmd5sWSIUX classified as tier: human-review (score: 60, reason: Security vulnerability or hotspot)
+[2026-12-18T13:41:13.924Z] [WARN] [Planner] Escalated high-risk issue AaKJUmF8nlTmd5sWSIUX for human review.
+[2026-12-18T13:41:13.937Z] [INFO] [Planner] All candidate issues escalated for human review. Generating report.
+[2026-12-18T13:41:13.952Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:42:16.923Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state
+[2026-12-18T13:42:17.939Z] [INFO] [Checkpoint] Recovery recorded: Crash recovery test event
+[2026-12-18T13:42:17.941Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:42:17.943Z] [INFO] [TestAgent] Hello test info
+[2026-12-18T13:42:17.945Z] [INFO] [TestAgent] EVENT: test_event_type {"foo":"bar"}
+[2026-12-18T13:44:27.048Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state
+[2026-12-18T13:44:28.332Z] [INFO] [Checkpoint] Recovery recorded: Crash recovery test event
+[2026-12-18T13:44:28.334Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:44:28.337Z] [INFO] [TestAgent] Hello test info
+[2026-12-18T13:44:28.338Z] [INFO] [TestAgent] EVENT: test_event_type {"foo":"bar"}
+[2026-12-18T13:50:58.659Z] [INFO] [Checkpoint] Recovery recorded: Resumed from interrupted state at step 'idle' (cycle 0)
+[2026-12-18T13:50:58.662Z] [INFO] [CLI] NightGuard starting shift. Duration: 6h, Once: false, DryRun: true
+[2026-12-18T13:50:58.663Z] [INFO] [CLI] Starting shift cycle at 2026-12-18T13:50:58.663Z
+[2026-12-18T13:50:58.665Z] [INFO] [Workflow] Starting NightGuard workflow (once=false, dryRun=true)...
+[2026-12-18T13:50:58.708Z] [INFO] [Analyst] Fetching SonarQube quality gate and open issues...
+[2026-12-18T13:51:00.273Z] [INFO] [Analyst] Found 0 open issues from SonarQube.
+[2026-12-18T13:51:00.275Z] [INFO] [Analyst] 0 candidate issues remaining after filtering checkpoint.
+[2026-12-18T13:51:00.276Z] [INFO] [Analyst] No open issues to fix. Shifting to report generation.
+[2026-12-18T13:51:00.288Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
+[2026-12-18T13:51:00.296Z] [INFO] [CLI] Waiting 120000ms before next cycle...
+[2026-12-18T13:52:16.234Z] [WARN] [CLI] Received SIGINT. Persisting checkpoint state as interrupted...
+[2026-12-18T13:52:51.461Z] [INFO] [CLI] NightGuard starting shift. Duration: 6h, Once: true, DryRun: true
+[2026-12-18T13:52:51.462Z] [INFO] [Workflow] Starting NightGuard workflow (once=true, dryRun=true)...
+[2026-12-18T13:52:51.475Z] [INFO] [Analyst] Fetching SonarQube quality gate and open issues...
+[2026-12-18T13:52:52.657Z] [INFO] [Analyst] Found 0 open issues from SonarQube.
+[2026-12-18T13:52:52.659Z] [INFO] [Analyst] 0 candidate issues remaining after filtering checkpoint.
+[2026-12-18T13:52:52.662Z] [INFO] [Analyst] No open issues to fix. Shifting to report generation.
+[2026-12-18T13:52:52.668Z] [INFO] [Reporter] Generated morning reports at C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.html and C:\Users\user\OneDrive\Documents\Night Shift\runs\morning-report.md
